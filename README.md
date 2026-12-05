@@ -1,5 +1,4 @@
-# Projetos-com-JAVA
-projetos em JAVA 
+projetos em JAVA 🤖
 ================================================================================
 SISTEMA DE CADASTRO DE PESSOAS (JAVA SWING + POSTGRESQL + MAVEN)
 ================================================================================
